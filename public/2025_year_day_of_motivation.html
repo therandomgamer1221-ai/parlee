@@ -1,0 +1,997 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>2025 Youth Empowerment Weekend — Day of Motivation • Parlé Endeavors</title>
+
+    <meta name="description" content="On April 12, 2025 at BMCC, Parlé Endeavors’ Day of Motivation brought youth together for identity, inspiration, and exposure—with workshops, headshots, mentorship, and more." />
+    <link rel="icon" type="image/png" sizes="144x144" href="../assets/img/black_logo.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="2025 Youth Empowerment Weekend — Day of Motivation • Parlé Endeavors" />
+    <meta property="og:description" content="A powerful day of identity, inspiration, and exposure: workshops, headshots, mentorship, and more at BMCC." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="2025 Youth Empowerment Weekend — Day of Motivation • Parlé Endeavors" />
+    <meta name="twitter:description" content="Workshops, headshots, mentorship & more at BMCC—empowering youth for their next steps." />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            primary: 'var(--primary_accent)',
+                            secondary: 'var(--secondary_accent)'
+                        }
+                    },
+                    boxShadow: {
+                        "soft": '0 10px 25px rgba(0,0,0,0.08)'
+                    },
+                    keyframes: {
+                        kenburns: {
+                            '0%': {
+                                transform: 'scale(1) translateZ(0)'
+                            },
+                            '100%': {
+                                transform: 'scale(1.06) translateZ(0)'
+                            }
+                        },
+                        fadeUp: {
+                            '0%': {
+                                opacity: 0,
+                                transform: 'translateY(16px)'
+                            },
+                            '100%': {
+                                opacity: 1,
+                                transform: 'translateY(0)'
+                            }
+                        },
+                        wordcycle: {
+                            '0%, 33%': {
+                                opacity: 1
+                            },
+                            '33.001%, 66%': {
+                                opacity: 0
+                            },
+                            '66.001%, 100%': {
+                                opacity: 0
+                            }
+                        }
+                    },
+                    animation: {
+                        kenburns: 'kenburns 18s ease-out both',
+                        fadeUp: 'fadeUp 700ms ease-out both'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Style css -->
+    <link rel="stylesheet" href="../assets/style.css">
+
+</head>
+
+<body id="_2025_year_day_of_motivation" class="font-manrope text-brand bg-white leading-relaxed selection:bg-brand-cyan/20">
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 bg-slate-900 text-white px-3 py-2 rounded">Skip to content</a>
+
+    <!-- ================= Header ================= -->
+    <header class="header sticky top-0 z-50 transition-colors" aria-label="Primary">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3">
+                <a href="./home.html#top" class="inline-flex items-center gap-3" aria-label="Parlé Endeavors home">
+                    <img src=" ../assets/img/Parle-Endeavors-Logo-Hori-09.png" alt="Parlé Endeavors logo" class="h-8 w-auto" />
+                </a>
+
+                <!-- Desktop nav -->
+                <nav class="desktop-nav items-center gap-8" aria-label="Main">
+                    <a href="./home.html" class="text-sm font-semibold text-neutral-600 hover:text-black">Home</a>
+
+                    <!-- About (button trigger) -->
+                    <button type="button" id="aboutBtn" class="text-sm font-semibold text-neutral-600 hover:text-black inline-flex items-center bg-transparent focus:outline-none   rounded" aria-haspopup="true" aria-expanded="false" aria-controls="aboutMenu">
+                        About
+                    </button>
+                    <div id="aboutMenu" class="menu-pop fixed z-[60] w-[280px] rounded-2xl border border-neutral-200 bg-white shadow-glow ring-1 ring-neutral-200/60 opacity-0 translate-y-2 invisible pointer-events-none">
+                        <ul class="p-2.5" role="menu" aria-label="About submenu">
+                            <li><a href="./about.html" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-neutral-800 hover:bg-neutral-50" role="menuitem"><span>Programs &amp; Services</span></a></li>
+                            <li><a href="./board.html" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-neutral-800 hover:bg-neutral-50" role="menuitem"><span>Board Members</span></a></li>
+                            <li><a href="./policy.html" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-neutral-800 hover:bg-neutral-50" role="menuitem"><span>Minor Safeguarding Policy</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Scholarship & Grant (button trigger) -->
+                    <button type="button" id="scholarBtn" class="text-sm font-semibold text-neutral-600 hover:text-black inline-flex items-center bg-transparent focus:outline-none   rounded" aria-haspopup="true" aria-expanded="false" aria-controls="scholarMenu">
+                        Scholarship &amp; Grant
+                    </button>
+                    <div id="scholarMenu" class="menu-pop fixed z-[60] w-[280px] rounded-none border-0 bg-white shadow-soft ring-0 opacity-0 translate-y-2 invisible pointer-events-none">
+                        <ul class="p-2.5" role="menu" aria-label="Scholarship &amp; Grant submenu">
+                            <li><a href="./scholarship_grant.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem"><span>Overview</span></a></li>
+                            <li><a href="./faq.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem"><span>FAQs</span></a></li>
+                            <li><a href="./grant_recipients.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem"><span>2023 Scholarship &amp; Grant Recipients</span></a></li>
+                        </ul>
+                    </div>
+
+                    <a href="./teen_poetry.html" class="text-sm font-semibold text-neutral-600 hover:text-black">2025 Teen Poetry Slam Series</a>
+                    <a href="./impact_partners.html" class="text-sm font-semibold text-neutral-600 hover:text-black">Impact &amp; Partners</a>
+
+                    <!-- Events (button trigger) -->
+                    <button type="button" id="eventsBtn" class="text-sm font-semibold text-neutral-600 hover:text-black inline-flex items-center bg-transparent focus:outline-none   rounded" aria-haspopup="true" aria-expanded="false" aria-controls="eventsMenu">
+                        Past Events
+                    </button>
+                    <div id="eventsMenu" class="menu-pop fixed z-[60] w-[280px] rounded-none border-0 bg-white shadow-soft ring-0 opacity-0 translate-y-2 invisible pointer-events-none">
+                        <ul class="p-2.5" role="menu" aria-label="Events submenu">
+                            <!-- Youth Empowerment Weekend (RIGHT-OPENING SUBMENU) -->
+                            <!-- <li class="has-sub">
+                                <a href="javascript:void(0)" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem" aria-haspopup="true" aria-expanded="false">Youth Empowerment Weekend</a>
+                                <ul class="sub-pop p-2.5" role="menu" aria-label="Youth Empowerment Weekend submenu">
+                                    <li><a href="./2025_year_day_of_motivation.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">2025 Year Day Of Motivation</a></li>
+                                    <li><a href="./april_10th _teen_open_mic.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">April 10th – Teen Open Mic</a></li>
+                                    <li><a href="./best_of_cuny_poetry_slam.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">BEST OF CUNY Poetry Slam</a></li>
+                                </ul>
+                            </li> -->
+                            <li>
+                                <a href="./youth-empowerment-weekend.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Youth Empowerment Weekend</a>
+                            </li>
+                            <li><a href="./best_of_brooklyn_poetry_slam_workshop_series.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Best Of Brooklyn Poetry Slam + Workshop Series</a></li>
+                            <li><a href="./mental_health_workshops_poetry_slam.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Mental Health Workshops &amp; Poetry Slam</a></li>
+                            <li><a href="./poetry_madness_writing_competition.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Poetry Madness Writing Competition</a></li>
+                            <li><a href="./youth_empowerment_poetry_slams.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">EmPOWERment Poetry Slams</a></li>
+                            <li>
+                                <a href="./teen-poetry-slam-series.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Teen Poetry Slam Series</a>
+                            </li>
+                            <!-- <li><a href="./2023_teen_poetry_slam_series.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">2023 Teen Poetry Slam Series</a></li>
+                            <li class="has-sub">
+                                <a href="#" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem" aria-haspopup="true" aria-expanded="false">2024 Teen Poetry Slam Series</a>
+                                <ul class="sub-pop p-2.5" role="menu" aria-label="2024 Teen Poetry Slam Series submenu">
+                                    <li><a href="./2024_teen_poetry_slam.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">2024 Teen Poetry Slams</a></li>
+                                    <li><a href="./slam_wild_card_entry.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Slam Wild Card Entry</a></li>
+                                </ul>
+                            </li> -->
+                            <li><a href="./writing_performance_workshops.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Writing &amp; Performance Workshops</a></li>
+                        </ul>
+                    </div>
+
+                    <a href="./contact.html" class="text-sm font-semibold text-neutral-600 hover:text-black">Contact</a>
+                </nav>
+
+                <div class="desktop-actions items-center gap-3">
+                    <a href="./donate.html" class="shine inline-flex items-center gap-2 rounded-full px-4 py-2 bg-[var(--brand-navy)]  text-white text-sm font-semibold shadow-glow hover:bg-slate-900 transition">
+                        Donate <i class="bi bi-heart-fill text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile toggle -->
+                <button class="mobile-toggle inline-flex h-10 w-10 items-center justify-center rounded-lg border btn-ghost" id="mobileToggle" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+                    <i class="bi bi-list text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden border-t border-neutral-100 bg-white" role="dialog" aria-modal="true">
+            <div class="mx-auto px-4 sm:px-6 lg:px-8 py-4 grid gap-2">
+                <a href="./home.html" class="py-2 font-semibold">Home</a>
+
+                <!-- About (MOBILE trigger: button) -->
+                <button type="button" id="mAbout" class="py-2 font-semibold inline-flex items-center justify-start gap-2 w-full" aria-controls="mAboutMenu" aria-expanded="false">
+                    <span>About</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                </button>
+                <ul id="mAboutMenu" class="m-sub hidden ml-3 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                    <li><a href="./about.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Programs &amp; Services</a></li>
+                    <li><a href="./board.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Board Members</a></li>
+                    <li><a href="./policy.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Minor Safeguarding Policy</a></li>
+                </ul>
+
+                <!-- Scholarship & Grant (MOBILE trigger: button) -->
+                <button type="button" id="mScholarTrigger" class="py-2 font-semibold inline-flex items-center justify-start gap-2 w-full" aria-controls="mScholarMenu" aria-expanded="false">
+                    <span>Scholarship &amp; Grant</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                </button>
+                <ul id="mScholarMenu" class="m-sub hidden ml-3 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                    <li><a href="./scholarship_grant.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Overview</a></li>
+                    <li><a href="./faq.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">FAQs</a></li>
+                    <li><a href="./grant_recipients.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">2023 Scholarship &amp; Grant Recipients</a></li>
+                </ul>
+
+                <a href="./teen_poetry.html" class="py-2 font-semibold">2025 Teen Poetry Slam Series</a>
+                <a href="./impact_partners.html" class="py-2 font-semibold">Impact &amp; Partners</a>
+
+                <!-- Events (MOBILE trigger: button) -->
+                <button type="button" id="mEventsTrigger" class="py-2 font-semibold inline-flex items-center justify-start gap-2 w-full" aria-controls="mEventsMenu" aria-expanded="false">
+                    <span>Events</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                </button>
+                <ul id="mEventsMenu" class="m-sub hidden ml-3 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                    <!-- <li class="has-sub">
+                        <button type="button" id="mYEWTrigger" class="block rounded-lg px-3 py-2 text-sm  w-full text-left inline-flex items-center justify-start gap-2" aria-controls="mYEWMenu" aria-expanded="false">
+                            <span>Youth Empowerment Weekend</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                        </button>
+                        <ul id="mYEWMenu" class="m-sub hidden ml-6 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                            <li><a href="./2025_year_day_of_motivation.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">2025 Year Day Of Motivation</a></li>
+                            <li><a href="./april_10th _teen_open_mic.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">April 10th – Teen Open Mic</a></li>
+                            <li><a href="./best_of_cuny_poetry_slam.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">BEST OF CUNY Poetry Slam</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./youth-empowerment-weekend.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Youth Empowerment Weekend</a></li>
+                    <li><a href="./best_of_brooklyn_poetry_slam_workshop_series.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Best Of Brooklyn Poetry Slam + Workshop Series</a></li>
+                    <li><a href="./mental_health_workshops_poetry_slam.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Mental Health Workshops &amp; Poetry Slam</a></li>
+                    <li><a href="./poetry_madness_writing_competition.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Poetry Madness Writing Competition</a></li>
+                    <li><a href="./youth_empowerment_poetry_slams.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">EmPOWERment Poetry Slams</a></li>
+                    <li>
+                        <a href="./teen-poetry-slam-series.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Teen Poetry Slam Series</a>
+                    </li>
+                    <!-- <li><a href="./teen_poetry.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">2023 Teen Poetry Slam Series</a></li>
+                    <li class="has-sub">
+                        <button type="button" id="m2024Trigger" class="block rounded-lg px-3 py-2 text-sm   w-full text-left inline-flex items-center justify-start gap-2" aria-controls="m2024Menu" aria-expanded="false">
+                            <span>2024 Teen Poetry Slam Series</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                        </button>
+                        <ul id="m2024Menu" class="m-sub hidden ml-6 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                            <li><a href="./2024_teen_poetry_slam.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">>2024 Teen Poetry Slams</a></li>
+                            <li><a href="./slam_wild_card_entry.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Slam Wild Card Entry</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./writing_performance_workshops.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Writing &amp; Performance Workshops</a></li>
+                </ul>
+
+                <a href="./contact.html" class="py-2 font-semibold">Contact</a>
+                <a href="./donate.html" class="mt-2 shine inline-flex items-center justify-center text-center gap-2 rounded-full px-4 py-2 bg-[var(--brand-navy)] text-white text-sm font-semibold shadow-glow hover:bg-slate-900 transition">Donate</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Context Band -->
+    <section class="py-2 border-b border-slate-200" aria-label="Series label">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center gap-3">
+            <img src="../assets/img/black_logo.png" width="90" height="90" alt="Parle Endeavors watermark" class="w-5 h-5" decoding="async" loading="lazy" data-asset-id="bg-logo-white.svg" />
+            <span class="badge">YOUTH EMPOWERMENT WEEKEND</span>
+        </div>
+    </section>
+
+    <!-- Hero -->
+    <main id="main">
+        <section id="hero" class="relative overflow-hidden">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center py-14">
+                <div class="order-2 md:order-1">
+                    <h1 class="font-heading text-4xl sm:text-5xl font-semibold">
+                        2025 Youth Empowerment Weekend: <span class="whitespace-nowrap">Day of Motivation</span>
+                    </h1>
+                    <p class="mt-4 text-neutral-600" dir="auto">Saturday, April 12, 2025 • Borough of Manhattan Community College (BMCC)</p>
+                    <p class="mt-3 text-neutral-600" dir="auto">Identity, <span class="underline decoration-[var(--secondary_accent)] decoration-2 underline-offset-2">inspiration</span>, and exposure — with actionable tips for post-secondary and post-college journeys.</p>
+                    <div class="mt-6 flex flex-wrap gap-3">
+                        <a href="./writing_performance_workshops.html" class="shine inline-flex items-center justify-center text-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition">Explore Workshops</a>
+                        <a href="#videos" class="btn-ghost inline-flex items-center justify-center text-center gap-2 rounded-xl px-5 py-3 brand-ring">Watch Recap</a>
+                    </div>
+                    <div class="mt-6 text-sm text-neutral-500" aria-hidden="true">
+                        <span class="mr-2">Themes:</span>
+                        <span class="inline-flex gap-2 align-middle">
+                            <span class="badge">identity</span>
+                        <span class="badge">inspiration</span>
+                        <span class="badge">exposure</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="relative order-1 md:order-2">
+                    <div class="relative rounded-3xl overflow-hidden shadow-soft scrim">
+                        <img id="hero-media" class="w-full h-auto block aspect-[16/10] md:aspect-[16/10] object-cover animate-kenburns parallax" src="../assets/img/Youth-Empowerment-Weekend-Main.jpg" width="1200" height="848" alt="Youth Empowerment Weekend main scene" fetchpriority="high"
+                            decoding="async" data-asset-id="Youth-Empowerment-Weekend-Main.jpg" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Overview -->
+        <section id="overview" class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-start">
+                <div class="reveal">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">A powerful day of motivation</h2>
+                    <p class="mt-4 text-neutral-800" dir="auto">On Saturday, April 12th, 2025, “The Day of Motivation” successfully brought young people together for a powerful celebration of identity, inspiration, and exposure. The event made sure that young people left feeling inspired, providing
+                        them with actionable tips to prepare for their post-secondary or post-college journey. Youth who attended the weekend event at Borough of Manhattan Community College (BMCC) benefitted from résumé and cover lettter reviews, mock
+                        interviews, tips on marketing strategies, workshops on mindfulness and self-expression, and much more.</p>
+                    <p class="mt-4 text-neutral-800" dir="auto">The agenda included a variety of engaging workshops and events for young people such as:</p>
+                    <ul class="mt-2 list-disc pl-6 text-neutral-600">
+                        <li>“Dress to Win: Styling for Success”</li>
+                        <li>“Secure the Bag: Own the Interview”</li>
+                        <li>“Brand you: Crafting Your story”</li>
+                        <li>“Stress Less, Achieve More: Managing Time &amp; Pressure”</li>
+                    </ul>
+                    <p class="mt-4 text-neutral-800" dir="auto">Professionals from various industries volunteered their time and resources to make the day special for the teens and young adults who came out on a Saturday for the event.</p>
+                </div>
+                <figure class="reveal">
+                    <img src="../assets/img/redd-wOj5odhDOZ0-unsplash.jpeg" width="6000" height="3375" class="w-full h-auto rounded-3xl shadow-soft object-cover aspect-[16/10]" alt="Audience inspired at a youth event" decoding="async" loading="lazy" data-asset-id="redd-wOj5odhDOZ0-unsplash.jpeg?id=4227"
+                    />
+                    <figcaption class="sr-only">Atmospheric visual supporting the event overview.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Agenda / Workshops + Chart -->
+        <section id="workshops" class="py-12 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-3 gap-10 items-start">
+                    <div class="lg:col-span-2 reveal">
+                        <h2 class="text-3xl sm:text-4xl font-semibold">Workshops &amp; activities</h2>
+                        <div class="mt-6 grid sm:grid-cols-2 gap-6">
+                            <article class="p-5 rounded-2xl border border-slate-200">
+                                <h3 class="font-semibold">Dress to Win</h3>
+                                <p class="text-sm text-neutral-600">Styling for success with confidence in professional settings.</p>
+                            </article>
+                            <article class="p-5 rounded-2xl border border-slate-200">
+                                <h3 class="font-semibold">Secure the Bag</h3>
+                                <p class="text-sm text-neutral-600">Own the interview with practice and practical feedback.</p>
+                            </article>
+                            <article class="p-5 rounded-2xl border border-slate-200">
+                                <h3 class="font-semibold">Brand You</h3>
+                                <p class="text-sm text-neutral-600">Crafting your story and basic marketing strategy.</p>
+                            </article>
+                            <article class="p-5 rounded-2xl border border-slate-200">
+                                <h3 class="font-semibold">Stress Less, Achieve More</h3>
+                                <p class="text-sm text-neutral-600">Time management and mindful approaches to pressure.</p>
+                            </article>
+                        </div>
+                        <p class="mt-6 text-neutral-600" dir="auto">In addition, young people benefitted from résumé &amp; cover letter reviews, mock interviews, tips on marketing strategies, workshops on mindfulness and self-expression, and much more.</p>
+                    </div>
+                    <div class="reveal">
+                        <div class="p-5 rounded-3xl border border-slate-200">
+                            <h3 class="font-semibold mb-3">Workshop mix</h3>
+                            <div class="h-56 relative">
+                                <canvas id="workshopChart" role="img" aria-label="Donut chart of workshop mix: equal balance across four themes" aria-describedby="workshopChartDesc"></canvas>
+                                <p id="workshopChartDesc" class="sr-only">Each of the four workshops represented roughly one quarter of programming focus.</p>
+                            </div>
+                            <div class="mt-4 grid grid-cols-4 text-center text-xs">
+                                <div>
+                                    <div class="w-3 h-3 rounded-full mx-auto" style="background: var(--primary_accent)"></div>
+                                    <p>Dress</p>
+                                </div>
+                                <div>
+                                    <div class="w-3 h-3 rounded-full mx-auto" style="background: var(--secondary_accent)"></div>
+                                    <p>Interview</p>
+                                </div>
+                                <div>
+                                    <div class="w-3 h-3 rounded-full mx-auto" style="background: color-mix(in srgb, var(--primary_accent) 70%, white)"></div>
+                                    <p>Brand</p>
+                                </div>
+                                <div>
+                                    <div class="w-3 h-3 rounded-full mx-auto" style="background: color-mix(in srgb, var(--secondary_accent) 70%, white)"></div>
+                                    <p>Mindset</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-4 grid grid-cols-4 gap-3 text-center">
+                            <div class="p-3 rounded-xl badge">
+                                <p class="text-2xl font-semibold counter" data-target="4">0</p>
+                                <p class="text-xs">Workshops</p>
+                            </div>
+                            <div class="p-3 rounded-xl badge">
+                                <p class="text-2xl font-semibold counter" data-target="2">0</p>
+                                <p class="text-xs">Recap videos</p>
+                            </div>
+                            <div class="p-3 rounded-xl badge">
+                                <p class="text-2xl font-semibold counter" data-target="1">0</p>
+                                <p class="text-xs">Campus</p>
+                            </div>
+                            <div class="p-3 rounded-xl badge">
+                                <p class="text-2xl font-semibold counter" data-target="1">0</p>
+                                <p class="text-xs">Day</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Feature: Dress to Win -->
+        <section id="dress" class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+                <div class="reveal">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">Dress to Win: Styling for Success</h2>
+                    <p class="mt-4 text-neutral-600" dir="auto">A fan favorite workshop was Dress to Win: Styling for Success co-facilitated by Maya Shelton of Well Cloth’d and stylist Carmen Davis. What made this workshop truly impactful was giving young individuals the space and freedom to expand
+                        their minds to dressing confidently for professional settings outside of school obligations.</p>
+                    <p class="mt-4 text-neutral-600" dir="auto">Every young person who attended the workshop was able to walk away with professional clothing. The workshop helped young people explore how fashion can be a compelling way to embellish confidence within oneself. Students can be seen
+                        having a great time developing their own professional style. With their newly created professional wardrobe, we have faith that they are ready to walk into any interview room with suave and style!</p>
+                </div>
+                <figure class="reveal">
+                    <img src="../assets/img/Youth-Empowerment-Weekend-Dress-Workshop.jpg" width="1200" height="750" class="w-full h-auto rounded-3xl shadow-soft object-cover aspect-[16/10]" alt="Dress to Win: students selecting professional attire" decoding="async" loading="lazy"
+                        data-asset-id="Youth-Empowerment-Weekend-Dress-Workshop.jpg" />
+                    <figcaption class="sr-only">Participants selecting professional attire at the Dress to Win workshop.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Headshots -->
+        <section id="headshots" class="py-12 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+                <figure class="order-2 lg:order-1 reveal">
+                    <img src="../assets/img/Youth-Empowerment-Weekend-Headshots.jpg" width="1200" height="824" class="w-full h-auto rounded-3xl shadow-soft object-cover aspect-[16/10]" alt="Youth receiving professional headshots" decoding="async" loading="lazy" data-asset-id="Youth-Empowerment-Weekend-Headshots.jpg"
+                    />
+                    <figcaption class="sr-only">Professional headshots provided to participants and facilitators.</figcaption>
+                </figure>
+                <div class="order-1 lg:order-2 reveal">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">Professional headshots</h2>
+                    <p class="mt-4 text-neutral-600" dir="auto">Photographer Rey Osoria provided headshots for youth participants and workshop facilitators.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mentorship -->
+        <section id="mentorship" class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-start">
+                <div class="reveal">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">Mentorship &amp; networking</h2>
+                    <p class="mt-4 text-neutral-600" dir="auto">The Day of Motivation also highlighted the importance of mentorship. While connecting with peers their own age was valuable, networking with the professionals in the room also proved to be extremely beneficial. With mentors present,
+                        a lovely exchange of ideas took flight— discourse about the future and how to navigate the hurdles on the path to success was the main focus between the professionals and the young adults in the room.</p>
+                    <p class="mt-4 text-neutral-600" dir="auto">Providing students with such an experience helps reshape any stigma they may have held about the adult world, with high hopes that it reinforces into something more positive that lasts beyond this weekend.</p>
+                </div>
+                <figure class="reveal">
+                    <img src="../assets/img/pexels-penda-kamati-1447009.jpeg" width="3456" height="5184" class="w-full h-auto rounded-3xl shadow-soft object-cover aspect-[4/3] md:aspect-[3/4]" alt="Mentor speaking with a young participant" decoding="async" loading="lazy"
+                        data-asset-id="pexels-penda-kamati-1447009.jpeg" />
+                    <figcaption class="sr-only">Mentors and youth exchanging ideas about the future.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Closing Impact -->
+        <section id="closing" class="py-12 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 items-center">
+                <div class="reveal">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">Equipping youth for what's next</h2>
+                    <p class="mt-4 text-neutral-600" dir="auto">Overall, this weekend and particularly the Day of Motivation was about equipping our young people with the resources they may lack due to age, social, and/or economic limitations. We successfully accomplished this by offering them
+                        an authentic perspective into the adult world— one that isn’t just stressful and exhausting, but rewarding and full of wholesome moments that you create.</p>
+                    <p class="mt-4 text-neutral-600" dir="auto">Time and time again, preparing our youth for the future remains a vital mission. Due to the engaging and fun nature of our workshops, young people were able to experience joy in building themselves into the professionals they want
+                        to be. Taking weekends like this to empower the youth gives them a stronger foundation to pursue even greater goals in their adulthood— and that makes all the difference!</p>
+                </div>
+                <figure class="reveal">
+                    <img src="../assets/img/Youth-Empowerment-Weekend-Collage.jpg" width="512" height="512" class="w-full h-auto rounded-3xl shadow-soft object-cover aspect-square" alt="Youth Empowerment Weekend collage" decoding="async" loading="lazy" data-asset-id="Youth-Empowerment-Weekend-Collage.jpg"
+                    />
+                    <figcaption class="sr-only">A collage from the Day of Motivation weekend.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <!-- Videos -->
+        <section id="videos" class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-semibold">Recap videos</h2>
+                <p class="mt-2 text-neutral-600">Short highlights capturing the energy and key moments from the Day of Motivation.</p>
+                <div class="mt-6 grid md:grid-cols-2 gap-6">
+                    <div class="rounded-3xl overflow-hidden shadow-soft">
+                        <div class="relative aspect-[16/9]" data-youtube="xywgf01BI4Q">
+                            <iframe title="Recap Video 1" class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/xywgf01BI4Q?rel=0&modestbranding=1&playsinline=1&mute=1&loop=1&playlist=xywgf01BI4Q" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p class="p-4 text-sm text-neutral-600">Video recap #1 from Youth Empowerment Weekend.</p>
+                    </div>
+                    <div class="rounded-3xl overflow-hidden shadow-soft">
+                        <div class="relative aspect-[16/9]" data-youtube="qopMdL7reu0">
+                            <iframe title="Recap Video 2" class="absolute inset-0 w-full h-full" src="https://www.youtube.com/embed/qopMdL7reu0?rel=0&modestbranding=1&playsinline=1&mute=1&loop=1&playlist=qopMdL7reu0" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <p class="p-4 text-sm text-neutral-600">Video recap #2 from Youth Empowerment Weekend.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sponsors -->
+        <section id="sponsors" class="py-12 border-t border-slate-200">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex items-baseline justify-between flex-wrap gap-4">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">Thank you to our Sponsors</h2>
+                    <span class="badge">Proud Recipient of the 2023 BeyGood Impact Grant</span>
+                </div>
+                <div class="mt-6 carousel relative" role="region" aria-roledescription="carousel" aria-label="Sponsor images" data-test="sponsor-carousel">
+                    <div class="overflow-hidden rounded-3xl border border-slate-200">
+                        <div class="flex" role="listbox">
+                            <div role="group" aria-label="Sponsors banner" class="min-w-full">
+                                <img src="../assets/img/Youth-Empowerment-Weekend-Sponsor-Post.jpg" width="700" height="440" alt="Logos of Youth Empowerment Weekend sponsors" class="w-full h-auto object-cover" decoding="async" loading="lazy" data-asset-id="Youth-Empowerment-Weekend-Sponsor-Post.jpg"
+                                />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sr-only" aria-live="polite" id="carousel-status">1 of 1</div>
+                </div>
+                <ul class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-2 text-sm text-neutral-600 list-disc pl-5">
+                    <li>Love &amp; Kindness Wellness Services</li>
+                    <li>Brownsville Neighborhood Health Action Center</li>
+                    <li>Jimmy Wagner Attorney-at-Law</li>
+                    <li>BMCC Office of Research</li>
+                    <li>BL@K Powered by Kargo</li>
+                    <li>Raising Canes</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Mission -->
+        <section id="about" class="py-12">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-3 gap-8 items-start">
+                <div class="lg:col-span-2 reveal">
+                    <h2 class="text-3xl sm:text-4xl font-semibold">Our mission</h2>
+                    <p class="mt-4 text-neutral-600" dir="auto">Mission: To empower young adults and support youth development through mentorship, scholarships, grants, exposure, and experience. We provide opportunities for supporting youth in the arts, media, journalism, entrepreneurship, and
+                        related fields.</p>
+                </div>
+                <div class="opacity-70 reveal flex items-center justify-center">
+                    <img src="../assets/img/black_logo.png" width="90" height="90" alt="Brand motif" class="w-24 h-24" decoding="async" loading="lazy" data-asset-id="bg-logo-white.svg-dup-mission" onerror="this.dataset.assetId='bg-logo-white.svg';" />
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= DOnate ================= -->
+        <section class="py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="relative overflow-hidden rounded-3xl border border-neutral-200 bg-white p-8 sm:p-12 shadow-soft text-center">
+                    <div class="absolute -inset-px rounded-3xl pointer-events-none" style="background:radial-gradient(80% 100% at 50% 0%, rgba(0,0,0,.06), transparent 60%)"></div>
+                    <h2 class="text-2xl sm:text-3xl font-bold">Help us amplify youth voice</h2>
+                    <p class="mt-2 text-neutral-600">Your donation powers mentorship, workshops and scholarships throughout NYC.</p>
+                    <div class="mt-6 flex items-center justify-center gap-3">
+                        <a href="./donate.html" class="shine inline-flex items-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition">Donate</a>
+                        <a href="./contact.html" class="btn-ghost inline-flex items-center gap-2 rounded-xl px-4 py-2 brand-ring">Volunteer</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= Contact ================= -->
+        <section id="contact" class="py-16 sm:py-20 bg-neutral-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10">
+                <div>
+                    <h2 class="text-3xl font-semibold">Get in touch</h2>
+                    <p class="mt-2 text-neutral-600">Have questions about programs, partnerships or press? Send a note—we reply quickly.</p>
+                    <div class="mt-6 space-y-2 text-sm text-blue">
+                        <div class="flex items-center gap-2 brand-text"><i class="bi bi-geo-alt"></i> Brooklyn, New York</div>
+                        <div class="flex items-center gap-2 brand-text"><i class="bi bi-envelope"></i> info@parleendeavors.org</div>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-soft grid gap-4" novalidate>
+                    <div>
+                        <label for="name" class="text-sm font-semibold">Your name</label>
+                        <input id="name" name="name" type="text" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="name">Please enter your name.</p>
+                    </div>
+                    <div>
+                        <label for="email" class="text-sm font-semibold">Your email</label>
+                        <input id="email" name="email" type="email" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="email">Please enter a valid email.</p>
+                    </div>
+                    <div>
+                        <label for="subject" class="text-sm font-semibold">Subject</label>
+                        <input id="subject" name="subject" type="text" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="subject">Please add a subject.</p>
+                    </div>
+                    <div>
+                        <label for="message" class="text-sm font-semibold">Your message</label>
+                        <textarea id="message" name="message" rows="5" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required></textarea>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="message">Please write a message.</p>
+                    </div>
+                    <div class="flex items-center justify-between gap-3 text-xs text-neutral-500">
+                        <label class="inline-flex items-center gap-2"><input type="checkbox" required> I consent to be contacted about my inquiry.</label>
+                        <span>We respect your privacy.</span>
+                    </div>
+                    <div class="pt-2"><button class="w-full shine inline-flex justify-center items-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition">Send message</button></div>
+                    <p id="formMsg" class="mt-2 text-sm"></p>
+                </form>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="border-t text-neutral-600 border-neutral-200 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 grid lg:grid-cols-3 gap-8 items-start">
+            <div class="space-y-4">
+                <img src=" ../assets/img/Parle-Endeavors-Logo-Hori-09.png" alt="Parlé Endeavors logo (inverse)" class="h-8 w-auto" />
+                <p class="text-sm font-bold text-brand">Empowering the future</p>
+                <p class="text-sm text-neutral-600">Empowering young adults through mentorship, scholarships, grants & experience. Brooklyn, New York.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-6 text-sm">
+                <div>
+                    <div class="font-semibold text-brand">Explore</div>
+                    <ul class="mt-3 space-y-2">
+                        <li><a class="hover:underline" href="./about.html">Programs</a></li>
+                        <li><a class="hover:underline" href="./impact_partners.html">Impact</a></li>
+                        <li><a class="hover:underline" href="./2025_year_day_of_motivation.html">Events</a></li>
+                        <li><a class="hover:underline" href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="font-semibold text-brand">Get involved</div>
+                    <ul class="mt-3 space-y-2">
+                        <li><a class="hover:underline" href="./donate.html">Donate</a></li>
+                        <li><a class="hover:underline" href="./contact.html">Volunteer</a></li>
+                        <li><a class="hover:underline" href="./scholarship_grant.html">Scholarships & Grants</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <div class="font-semibold text-brand">Newsletter</div>
+                <form class="flex gap-2" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks!';">
+                    <input type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring" aria-label="Email address">
+                    <button class="rounded-xl bg-[var(--brand-navy)] px-4 py-2 text-white font-semibold shadow-glow hover:bg-slate-900 transition">Subscribe</button>
+                </form>
+                <div class="flex items-center gap-3 text-xl text-neutral-600">
+                    <a href="https://www.instagram.com/parleendeavors/" aria-label="Instagram" class="text-blue text-blue-hover"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.facebook.com/parleendeavors/" aria-label="Facebook" class="text-blue text-blue-hover"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.linkedin.com/company/parle-endeavors" aria-label="LinkedIn" class="text-blue text-blue-hover"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-neutral-200 py-6 text-center text-xs text-neutral-500">© <span id="year"></span> Parlé Endeavors, Inc. All rights reserved.</div>
+    </footer>
+
+    <!-- Chart.js CDN (deferred) -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+
+    <!-- script js -->
+    <script src="../assets/script.js"></script>
+
+    <script>
+        (function() {
+            'use strict';
+            const $ = (sel, ctx = document) => ctx.querySelector(sel);
+            const $$ = (sel, ctx = document) => Array.from(ctx.querySelectorAll(sel));
+
+            // ===============================
+            // Hero luminance check + parallax
+            // ===============================
+            const heroImg = $('#hero-media');
+
+            function averageLuminance(img) {
+                try {
+                    const c = document.createElement('canvas');
+                    const w = c.width = 64,
+                        h = c.height = 64;
+                    const ctx = c.getContext('2d');
+                    ctx.drawImage(img, 0, 0, w, h);
+                    const data = ctx.getImageData(0, 0, w, h).data;
+                    let sum = 0,
+                        n = 0;
+                    for (let i = 0; i < data.length; i += 4) {
+                        const r = data[i],
+                            g = data[i + 1],
+                            b = data[i + 2];
+                        const lum = (0.2126 * r + 0.7152 * g + 0.0722 * b) / 255; // 0..1
+                        sum += lum;
+                        n++;
+                    }
+                    return sum / n;
+                } catch (err) {
+                    return 1;
+                }
+            }
+
+            function applyHeroScrim() {
+                if (!heroImg) return;
+                const lum = averageLuminance(heroImg);
+                const heroSection = $('#hero');
+                if (!heroSection) return;
+                if (lum < 0.55) {
+                    heroSection.classList.add('hero-dark');
+                } else {
+                    heroSection.classList.remove('hero-dark');
+                }
+            }
+
+            if (heroImg) {
+                heroImg.addEventListener('load', applyHeroScrim);
+                if (heroImg.complete) applyHeroScrim();
+            }
+
+            let rafId;
+            const parallax = () => {
+                if (!heroImg) return;
+                const rect = heroImg.getBoundingClientRect();
+                if (!rect) return;
+                const offset = Math.max(-30, Math.min(30, (window.scrollY || 0) * 0.05));
+                heroImg.style.transform = 'translateY(' + offset + 'px) scale(1.04)';
+                rafId = requestAnimationFrame(function() {});
+            };
+            window.addEventListener('scroll', function() {
+                window.requestAnimationFrame(parallax);
+            }, {
+                passive: true
+            });
+
+            // ===============================
+            // Auto-extract brand colors from logo and apply
+            // ===============================
+            const logoImg = $('#logo-source');
+
+            function getBrandColorsFromImage(img) {
+                try {
+                    const c = document.createElement('canvas');
+                    const w = c.width = 100,
+                        h = c.height = 100;
+                    const ctx = c.getContext('2d');
+                    ctx.drawImage(img, 0, 0, w, h);
+                    const data = ctx.getImageData(0, 0, w, h).data;
+                    const buckets = new Map();
+                    for (let i = 0; i < data.length; i += 4) {
+                        const r = data[i],
+                            g = data[i + 1],
+                            b = data[i + 2],
+                            a = data[i + 3];
+                        if (a < 200) continue; // ignore transparent
+                        // ignore near white/near black
+                        const max = Math.max(r, g, b),
+                            min = Math.min(r, g, b);
+                        if (max > 245 && min > 235) continue; // near white
+                        if (max < 24 && min < 24) continue; // near black
+                        // quantize to reduce noise
+                        const qr = (r / 16 | 0) * 16,
+                            qg = (g / 16 | 0) * 16,
+                            qb = (b / 16 | 0) * 16;
+                        const key = qr + ',' + qg + ',' + qb;
+                        buckets.set(key, (buckets.get(key) || 0) + 1);
+                    }
+                    const sorted = Array.from(buckets.entries()).sort(function(a, b) {
+                        return b[1] - a[1];
+                    });
+                    const primary = (sorted[0] && sorted[0][0]) || '17,24,39';
+                    let secondary = (sorted[1] && sorted[1][0]) || '71,85,105';
+                    // if too close, pick a farther color
+                    const parts = primary.split(',').map(Number);
+                    const pr = parts[0],
+                        pg = parts[1],
+                        pb = parts[2];
+                    for (let i = 0; i < sorted.length; i++) {
+                        const k = sorted[i][0];
+                        const rgb = k.split(',').map(Number);
+                        const r = rgb[0],
+                            g = rgb[1],
+                            b = rgb[2];
+                        const dist = Math.hypot(pr - r, pg - g, pb - b);
+                        if (dist > 40) {
+                            secondary = k;
+                            break;
+                        }
+                    }
+                    const prim = 'rgb(' + primary + ')';
+                    const sec = 'rgb(' + secondary + ')';
+                    return {
+                        prim: prim,
+                        sec: sec
+                    };
+                } catch (e) {
+                    return {
+                        prim: 'rgb(17,24,39)',
+                        sec: 'rgb(71,85,105)'
+                    };
+                }
+            }
+
+            function applyBrandColors() {
+                if (!logoImg) return;
+                const colors = getBrandColorsFromImage(logoImg);
+                const prim = colors.prim;
+                const sec = colors.sec;
+                document.documentElement.style.setProperty('--primary_accent', prim);
+                document.documentElement.style.setProperty('--secondary_accent', sec);
+                const meta = $('#theme-color-meta');
+                if (meta) meta.setAttribute('content', prim);
+            }
+
+            if (logoImg) {
+                logoImg.addEventListener('load', applyBrandColors);
+                if (logoImg.complete) applyBrandColors();
+            }
+
+            // ===============================
+            // Scroll reveal
+            // ===============================
+            const revealEls = $$('.reveal');
+            const io = new IntersectionObserver(function(entries) {
+                entries.forEach(function(e) {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('is-visible');
+                        io.unobserve(e.target);
+                    }
+                });
+            }, {
+                threshold: 0.15
+            });
+            revealEls.forEach(function(el) {
+                io.observe(el);
+            });
+
+            // ===============================
+            // Counters
+            // ===============================
+            const counters = $$('.counter');
+            const co = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = parseInt(el.dataset.target || '0', 10);
+                        let cur = 0;
+                        const step = Math.max(1, Math.floor(target / 40));
+                        const t = setInterval(function() {
+                            cur += step;
+                            if (cur >= target) {
+                                cur = target;
+                                clearInterval(t);
+                            }
+                            el.textContent = cur;
+                        }, 30);
+                        co.unobserve(el);
+                    }
+                });
+            }, {
+                threshold: 0.6
+            });
+            counters.forEach(function(el) {
+                co.observe(el);
+            });
+
+            // ===============================
+            // Chart — initialize once brand colors are ready
+            // ===============================
+            function initChart() {
+                try {
+                    const ctx = $('#workshopChart');
+                    if (!ctx || !window.Chart) return;
+                    if (ctx._chart) {
+                        ctx._chart.destroy();
+                    }
+                    const prim = getComputedStyle(document.documentElement).getPropertyValue('--primary_accent').trim();
+                    const sec = getComputedStyle(document.documentElement).getPropertyValue('--secondary_accent').trim();
+                    ctx._chart = new Chart(ctx, {
+                        type: 'doughnut',
+                        data: {
+                            labels: ['Dress', 'Interview', 'Brand', 'Mindset'],
+                            datasets: [{
+                                data: [25, 25, 25, 25],
+                                backgroundColor: [
+                                    prim,
+                                    sec,
+                                    'color-mix(in srgb, ' + prim + ' 70%, white)',
+                                    'color-mix(in srgb, ' + sec + ' 70%, white)'
+                                ],
+                                borderWidth: 0
+                            }]
+                        },
+                        options: {
+                            responsive: true,
+                            maintainAspectRatio: false,
+                            cutout: '60%',
+                            plugins: {
+                                legend: {
+                                    display: false
+                                }
+                            }
+                        }
+                    });
+                } catch (err) {
+                    // fail soft
+                }
+            }
+
+            if (document.readyState !== 'loading') initChart();
+            else document.addEventListener('DOMContentLoaded', initChart);
+            window.addEventListener('resize', function() {
+                initChart();
+            });
+
+            // ===============================
+            // Carousel engine (graceful fallback for 1 item)
+            // ===============================
+            const carousels = $$('.carousel');
+            carousels.forEach(function(car) {
+                const listbox = car.querySelector('[role=listbox]');
+                const groups = car.querySelectorAll('[role=group]');
+                let idx = 0;
+                let timer;
+
+                function update() {
+                    if (!listbox) return;
+                    listbox.style.transform = 'translateX(-' + (idx * 100) + '%)';
+                    const status = $('#carousel-status');
+                    if (status) status.textContent = (idx + 1) + ' of ' + groups.length;
+                }
+
+                function next() {
+                    idx = (idx + 1) % groups.length;
+                    update();
+                }
+
+                function start() {
+                    if (groups.length > 1) {
+                        timer = setInterval(next, 4000);
+                    }
+                }
+
+                function stop() {
+                    clearInterval(timer);
+                }
+                car.addEventListener('mouseenter', stop);
+                car.addEventListener('mouseleave', start);
+                document.addEventListener('visibilitychange', function() {
+                    if (document.hidden) stop();
+                    else start();
+                });
+                car.tabIndex = 0;
+                car.addEventListener('keydown', function(e) {
+                    if (e.key === 'ArrowRight') {
+                        stop();
+                        next();
+                    }
+                    if (e.key === 'ArrowLeft') {
+                        stop();
+                        idx = (idx - 1 + groups.length) % groups.length;
+                        update();
+                    }
+                });
+                start();
+                update();
+            });
+
+            // ===============================
+            // Developer QA validator
+            // ===============================
+            function qaValidator() {
+                const usedIds = new Map();
+                const imgs = $$('img[data-asset-id]');
+                const allowRepeat = new Set(['Parle-Endeavors-Logo-Hori-09.png']);
+                // duplicate base-name detection (to avoid rendering 1152x720 variants alongside originals)
+                const baseKey = function(url) {
+                    try {
+                        const u = new URL(url, location.href);
+                        const f = u.pathname.split('/').pop();
+                        return f.replace(/-\d+x\d+(?=\.[a-zA-Z]+$)/, '').replace(/\?.*$/, '');
+                    } catch (e) {
+                        return url;
+                    }
+                };
+                const seenBase = new Set();
+                imgs.forEach(function(img) {
+                    const id = img.dataset.assetId;
+                    const src = img.getAttribute('src');
+                    const key = baseKey(src);
+                    if (seenBase.has(key) && !allowRepeat.has(id)) {
+                        const fig = img.closest('figure');
+                        if (fig) {
+                            fig.remove();
+                        } else {
+                            img.remove();
+                        }
+                    } else {
+                        seenBase.add(key);
+                    }
+                    if (!allowRepeat.has(id)) {
+                        if (usedIds.has(id)) usedIds.set(id, usedIds.get(id) + 1);
+                        else usedIds.set(id, 1);
+                    }
+                });
+                // Assert non-empty key sections
+                const required = ['hero', 'overview', 'workshops', 'dress', 'headshots', 'mentorship', 'closing', 'videos', 'sponsors', 'about', 'contact', 'donate'];
+                const rendered = required.every(function(id) {
+                    return document.getElementById(id);
+                });
+                const qa = {
+                    assetsCount: imgs.length,
+                    duplicatesRemoved: Array.from(usedIds.entries()).filter(function(entry) {
+                        return entry[1] > 1;
+                    }).length,
+                    sectionsRendered: rendered
+                };
+                console.log('[QA Report]', qa);
+            }
+
+            if (document.readyState !== 'loading') qaValidator();
+            else document.addEventListener('DOMContentLoaded', qaValidator);
+
+        })();
+    </script>
+
+
+</body>
+
+</html>

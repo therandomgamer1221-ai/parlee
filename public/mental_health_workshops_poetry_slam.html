@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Parlé Endeavors — Empowering the Future</title>
+
+    <meta name="description" content="Parlé Endeavors presents Mental Health Workshops & a Poetry Slam as part of the ‘My Mind, My Identity’ series. Open to youth ages 15–24. Workshops on March 20 & 27 at 6:00pm; Slam at 5:00pm in Brooklyn. Prizes: $250 / $150 / $100."
+    />
+    <link rel="icon" type="image/png" sizes="144x144" href="../assets/img/black_logo.png" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Parlé Endeavors — Mental Health Workshops & Poetry Slam" />
+    <meta property="og:description" content="Open to youth ages 15–24. Workshops: March 20 & 27 at 6:00pm. Poetry Slam at 5:00pm in Brooklyn. Prizes awarded." />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Parlé Endeavors — Mental Health Workshops & Poetry Slam" />
+    <meta name="twitter:description" content="Open to youth ages 15–24. Workshops: March 20 & 27 at 6:00pm. Poetry Slam at 5:00pm in Brooklyn. Prizes awarded." />
+
+    <!-- Google Fonts  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand1: 'var(--primary_accent)',
+                        brand2: 'var(--secondary_accent)'
+                    },
+                    boxShadow: {
+                        soft: '0 10px 30px rgba(0,0,0,0.08)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet" />
+
+    <!-- Style css -->
+    <link rel="stylesheet" href="../assets/style.css">
+
+</head>
+
+<body id="mental_health" class="font-manrope text-brand bg-white selection:bg-brand-cyan/20">
+    <a href="#main" class="sr-only sr-only-focusable z-50 absolute left-3 top-3 px-3 py-2 rounded-md bg-brand1 text-white">Skip to content</a>
+
+    <!-- ================= Header ================= -->
+    <header class="header sticky top-0 z-50 transition-colors" aria-label="Primary">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between py-3">
+                <a href="./home.html#top" class="inline-flex items-center gap-3" aria-label="Parlé Endeavors home">
+                    <img src=" ../assets/img/Parle-Endeavors-Logo-Hori-09.png" alt="Parlé Endeavors logo" class="h-8 w-auto" />
+                </a>
+
+                <!-- Desktop nav -->
+                <nav class="desktop-nav items-center gap-8" aria-label="Main">
+                    <a href="./home.html" class="text-sm font-semibold text-neutral-600 hover:text-black">Home</a>
+
+                    <!-- About (button trigger) -->
+                    <button type="button" id="aboutBtn" class="text-sm font-semibold text-neutral-600 hover:text-black inline-flex items-center bg-transparent focus:outline-none   rounded" aria-haspopup="true" aria-expanded="false" aria-controls="aboutMenu">
+                        About
+                    </button>
+                    <div id="aboutMenu" class="menu-pop fixed z-[60] w-[280px] rounded-2xl border border-neutral-200 bg-white shadow-glow ring-1 ring-neutral-200/60 opacity-0 translate-y-2 invisible pointer-events-none">
+                        <ul class="p-2.5" role="menu" aria-label="About submenu">
+                            <li><a href="./about.html" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-neutral-800 hover:bg-neutral-50" role="menuitem"><span>Programs &amp; Services</span></a></li>
+                            <li><a href="./board.html" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-neutral-800 hover:bg-neutral-50" role="menuitem"><span>Board Members</span></a></li>
+                            <li><a href="./policy.html" class="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-semibold text-neutral-800 hover:bg-neutral-50" role="menuitem"><span>Minor Safeguarding Policy</span></a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Scholarship & Grant (button trigger) -->
+                    <button type="button" id="scholarBtn" class="text-sm font-semibold text-neutral-600 hover:text-black inline-flex items-center bg-transparent focus:outline-none   rounded" aria-haspopup="true" aria-expanded="false" aria-controls="scholarMenu">
+                        Scholarship &amp; Grant
+                    </button>
+                    <div id="scholarMenu" class="menu-pop fixed z-[60] w-[280px] rounded-none border-0 bg-white shadow-soft ring-0 opacity-0 translate-y-2 invisible pointer-events-none">
+                        <ul class="p-2.5" role="menu" aria-label="Scholarship &amp; Grant submenu">
+                            <li><a href="./scholarship_grant.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem"><span>Overview</span></a></li>
+                            <li><a href="./faq.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem"><span>FAQs</span></a></li>
+                            <li><a href="./grant_recipients.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem"><span>2023 Scholarship &amp; Grant Recipients</span></a></li>
+                        </ul>
+                    </div>
+
+                    <a href="./teen_poetry.html" class="text-sm font-semibold text-neutral-600 hover:text-black">2025 Teen Poetry Slam Series</a>
+                    <a href="./impact_partners.html" class="text-sm font-semibold text-neutral-600 hover:text-black">Impact &amp; Partners</a>
+
+                    <!-- Events (button trigger) -->
+                    <button type="button" id="eventsBtn" class="text-sm font-semibold text-neutral-600 hover:text-black inline-flex items-center bg-transparent focus:outline-none   rounded" aria-haspopup="true" aria-expanded="false" aria-controls="eventsMenu">
+                        Past Events
+                    </button>
+                    <div id="eventsMenu" class="menu-pop fixed z-[60] w-[280px] rounded-none border-0 bg-white shadow-soft ring-0 opacity-0 translate-y-2 invisible pointer-events-none">
+                        <ul class="p-2.5" role="menu" aria-label="Events submenu">
+                            <!-- Youth Empowerment Weekend (RIGHT-OPENING SUBMENU) -->
+                            <!-- <li class="has-sub">
+                                <a href="javascript:void(0)" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem" aria-haspopup="true" aria-expanded="false">Youth Empowerment Weekend</a>
+                                <ul class="sub-pop p-2.5" role="menu" aria-label="Youth Empowerment Weekend submenu">
+                                    <li><a href="./2025_year_day_of_motivation.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">2025 Year Day Of Motivation</a></li>
+                                    <li><a href="./april_10th _teen_open_mic.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">April 10th – Teen Open Mic</a></li>
+                                    <li><a href="./best_of_cuny_poetry_slam.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">BEST OF CUNY Poetry Slam</a></li>
+                                </ul>
+                            </li> -->
+                            <li>
+                                <a class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" href="./youth-empowerment-weekend.html" role="menuitem">Youth Empowerment Weekend</a>
+                            </li>
+                            <li><a href="./best_of_brooklyn_poetry_slam_workshop_series.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Best Of Brooklyn Poetry Slam + Workshop Series</a></li>
+                            <li><a href="./mental_health_workshops_poetry_slam.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Mental Health Workshops &amp; Poetry Slam</a></li>
+                            <li><a href="./poetry_madness_writing_competition.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Poetry Madness Writing Competition</a></li>
+                            <li><a href="./youth_empowerment_poetry_slams.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">EmPOWERment Poetry Slams</a></li>
+                            <li><a href="./teen-poetry-slam-series.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Teen Poetry Slam Series</a></li>
+                            <!-- <li><a href="./2023_teen_poetry_slam_series.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">2023 Teen Poetry Slam Series</a></li>
+                            <li class="has-sub">
+                                <a href="#" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem" aria-haspopup="true" aria-expanded="false">2024 Teen Poetry Slam Series</a>
+                                <ul class="sub-pop p-2.5" role="menu" aria-label="2024 Teen Poetry Slam Series submenu">
+                                    <li><a href="./2024_teen_poetry_slam.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">2024 Teen Poetry Slams</a></li>
+                                    <li><a href="./slam_wild_card_entry.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Slam Wild Card Entry</a></li>
+                                </ul>
+                            </li> -->
+                            <li><a href="./writing_performance_workshops.html" class="flex items-center gap-2 px-3 py-2 text-sm font-semibold text-neutral-600 hover:text-black" role="menuitem">Writing &amp; Performance Workshops</a></li>
+                        </ul>
+                    </div>
+
+                    <a href="./contact.html" class="text-sm font-semibold text-neutral-600 hover:text-black">Contact</a>
+                </nav>
+
+                <div class="desktop-actions items-center gap-3">
+                    <a href="./donate.html" class="shine inline-flex items-center gap-2 rounded-full px-4 py-2 bg-[var(--brand-navy)]  text-white text-sm font-semibold shadow-glow hover:bg-slate-900 transition">
+                        Donate <i class="bi bi-heart-fill text-xs"></i>
+                    </a>
+                </div>
+
+                <!-- Mobile toggle -->
+                <button class="mobile-toggle inline-flex h-10 w-10 items-center justify-center rounded-lg border btn-ghost" id="mobileToggle" aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu">
+                    <i class="bi bi-list text-xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile menu -->
+        <div id="mobileMenu" class="hidden border-t border-neutral-100 bg-white" role="dialog" aria-modal="true">
+            <div class="mx-auto px-4 sm:px-6 lg:px-8 py-4 grid gap-2">
+                <a href="./home.html" class="py-2 font-semibold">Home</a>
+
+                <!-- About (MOBILE trigger: button) -->
+                <button type="button" id="mAbout" class="py-2 font-semibold inline-flex items-center justify-start gap-2 w-full" aria-controls="mAboutMenu" aria-expanded="false">
+                    <span>About</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                </button>
+                <ul id="mAboutMenu" class="m-sub hidden ml-3 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                    <li><a href="./about.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Programs &amp; Services</a></li>
+                    <li><a href="./board.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Board Members</a></li>
+                    <li><a href="./policy.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Minor Safeguarding Policy</a></li>
+                </ul>
+
+                <!-- Scholarship & Grant (MOBILE trigger: button) -->
+                <button type="button" id="mScholarTrigger" class="py-2 font-semibold inline-flex items-center justify-start gap-2 w-full" aria-controls="mScholarMenu" aria-expanded="false">
+                    <span>Scholarship &amp; Grant</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                </button>
+                <ul id="mScholarMenu" class="m-sub hidden ml-3 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                    <li><a href="./scholarship_grant.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Overview</a></li>
+                    <li><a href="./faq.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">FAQs</a></li>
+                    <li><a href="./grant_recipients.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">2023 Scholarship &amp; Grant Recipients</a></li>
+                </ul>
+
+                <a href="./teen_poetry.html" class="py-2 font-semibold">2025 Teen Poetry Slam Series</a>
+                <a href="./impact_partners.html" class="py-2 font-semibold">Impact &amp; Partners</a>
+
+                <!-- Events (MOBILE trigger: button) -->
+                <button type="button" id="mEventsTrigger" class="py-2 font-semibold inline-flex items-center justify-start gap-2 w-full" aria-controls="mEventsMenu" aria-expanded="false">
+                    <span>Events</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                </button>
+                <ul id="mEventsMenu" class="m-sub hidden ml-3 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                    <!-- <li class="has-sub">
+                        <button type="button" id="mYEWTrigger" class="block rounded-lg px-3 py-2 text-sm  w-full text-left inline-flex items-center justify-start gap-2" aria-controls="mYEWMenu" aria-expanded="false">
+                            <span>Youth Empowerment Weekend</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                        </button>
+                        <ul id="mYEWMenu" class="m-sub hidden ml-6 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                            <li><a href="./2025_year_day_of_motivation.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">2025 Year Day Of Motivation</a></li>
+                            <li><a href="./april_10th _teen_open_mic.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">April 10th – Teen Open Mic</a></li>
+                            <li><a href="./best_of_cuny_poetry_slam.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">BEST OF CUNY Poetry Slam</a></li>
+                        </ul>
+                    </li> -->
+                    <li>
+                        <a class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50" href="./youth-empowerment-weekend.html">Youth Empowerment Weekend</a>
+                    </li>
+                    <li><a href="./best_of_brooklyn_poetry_slam_workshop_series.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Best Of Brooklyn Poetry Slam + Workshop Series</a></li>
+                    <li><a href="./mental_health_workshops_poetry_slam.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Mental Health Workshops &amp; Poetry Slam</a></li>
+                    <li><a href="./poetry_madness_writing_competition.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Poetry Madness Writing Competition</a></li>
+                    <li><a href="./youth_empowerment_poetry_slams.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">EmPOWERment Poetry Slams</a></li>
+                    <li><a href="./teen-poetry-slam-series.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Teen Poetry Slam Series</a></li>
+                    <!-- <li><a href="./teen_poetry.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">2023 Teen Poetry Slam Series</a></li>
+                    <li class="has-sub">
+                        <button type="button" id="m2024Trigger" class="block rounded-lg px-3 py-2 text-sm   w-full text-left inline-flex items-center justify-start gap-2" aria-controls="m2024Menu" aria-expanded="false">
+                            <span>2024 Teen Poetry Slam Series</span><span class="m-arrow inline-block text-[14px] leading-none text-neutral-600">›</span>
+                        </button>
+                        <ul id="m2024Menu" class="m-sub hidden ml-6 pl-3 border-neutral-100 grid gap-1" data-open="false">
+                            <li><a href="./2024_teen_poetry_slam.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">>2024 Teen Poetry Slams</a></li>
+                            <li><a href="./slam_wild_card_entry.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Slam Wild Card Entry</a></li>
+                        </ul>
+                    </li> -->
+                    <li><a href="./writing_performance_workshops.html" class="block rounded-lg px-3 py-2 text-sm text-neutral-800 hover:bg-neutral-50">Writing &amp; Performance Workshops</a></li>
+                </ul>
+
+                <a href="./contact.html" class="py-2 font-semibold">Contact</a>
+                <a href="./donate.html" class="mt-2 shine inline-flex items-center justify-center text-center gap-2 rounded-full px-4 py-2 bg-[var(--brand-navy)] text-white text-sm font-semibold shadow-glow hover:bg-slate-900 transition">Donate</a>
+            </div>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <!-- Hero -->
+        <section id="home" class="hero relative overflow-hidden">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-12 md:py-20">
+                <div class="grid md:grid-cols-12 gap-8 items-center">
+                    <!-- Copy (favor copy 60/40 because headline is concise) -->
+                    <div class="hero-copy md:col-span-7 lg:col-span-6">
+                        <h1 class="font-heading text-4xl sm:text-5xl font-semibold">Mental Health Workshops &amp; Poetry Slam</h1>
+                        <p class="mt-4 text-neutral-600">My Mind, My Identity: Healing Through Vulnerability &amp; Poetry Series</p>
+                        <div class="mt-6 flex flex-wrap gap-3">
+                            <a href="./writing_performance_workshops.html" class="shine inline-flex items-center justify-center text-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition">View Workshops</a>
+                            <a id="registerTop" href="https://docs.google.com/forms/d/e/1FAIpQLSfGNKDMgGmCI_oRYgFyvZeB1AkkdKJH3phkJ5nBsjJbpu7z3Q/viewform" class="btn-ghost inline-flex items-center justify-center text-center gap-2 rounded-xl px-5 py-3 brand-ring">Register Here</a>
+                        </div>
+                    </div>
+                    <!-- Media -->
+                    <div class="md:col-span-5 lg:col-span-6">
+                        <div class="hero-media">
+                            <img id="heroImg" src="../assets/img/Parle-Endeavors-Mental-Wellness-Poetry-Slam.jpg" alt="Parlé Endeavors Mental Wellness Poetry Slam poster" width="1545" height="2000" decoding="async" fetchpriority="high" onerror="this.classList.add('placeholder')">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- subtle parallax element -->
+            <div class="pointer-events-none absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-white"></div>
+        </section>
+
+        <!-- Intro / Collaboration -->
+        <section id="about" class="py-14 sm:py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid md:grid-cols-12 gap-8 items-center">
+                    <div class="md:col-span-6 reveal">
+                        <h2 class="text-3xl sm:text-4xl font-semibold">Parlé Endeavors, in collaboration</h2>
+                        <p class="mt-4 text-neutral-600" dir="auto">Parlé Endeavors, in collaboration with <a href="https://lk-wellness.com/" class="underline text-brand">Love &amp; Kindness Wellness Services</a> and the <a href="https://www.nyc.gov/site/doh/health/neighborhood-health/action-center-brownsville.page"
+                                class="underline text-brand">Brownsville Neighborhood Health Action Center</a>, are hosting a poetry workshop series on mental wellness.</p>
+                        <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-4" role="list">
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <p class="text-sm text-neutral-500">Eligibility</p>
+                                <p class="font-medium mt-1">All events are open to youth ages 15 – 24.</p>
+                            </div>
+                            <div class="p-4 rounded-2xl border border-slate-200">
+                                <p class="text-sm text-neutral-500">Attendance</p>
+                                <p class="font-medium mt-1">You don’t have to attend the poetry slam to attend the workshop.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="md:col-span-6 reveal">
+                        <div class="rounded-2xl overflow-hidden shadow-soft">
+                            <img src="../assets/img/pexels-penda-kamati-1447009.jpeg" alt="Young adult participating in a wellness-focused activity" width="3456" height="5184" decoding="async" loading="lazy" onerror="this.classList.add('placeholder')" />
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Key Info Carousel -->
+                <div class="mt-10">
+                    <div class="carousel group" aria-roledescription="carousel" aria-label="Key event information" data-test="carousel">
+                        <div class="carousel-track" id="infoTrack" role="list">
+                            <div class="carousel-item p-6 rounded-2xl border border-slate-200" role="group" aria-roledescription="slide" aria-label="1 of 3">
+                                <p class="text-neutral-500 text-sm">Eligibility</p>
+                                <p class="mt-1 font-medium">All events are open to youth ages 15 – 24.</p>
+                            </div>
+                            <div class="carousel-item p-6 rounded-2xl border border-slate-200" role="group" aria-roledescription="slide" aria-label="2 of 3">
+                                <p class="text-neutral-500 text-sm">Workshops are independent</p>
+                                <p class="mt-1 font-medium">You don’t have to attend the poetry slam to attend the workshop.</p>
+                            </div>
+                            <div class="carousel-item p-6 rounded-2xl border border-slate-200" role="group" aria-roledescription="slide" aria-label="3 of 3">
+                                <p class="text-neutral-500 text-sm">Incentive</p>
+                                <p class="mt-1 font-medium">First 10 participants who attend both workshops and the slam receive a Visa gift card.</p>
+                            </div>
+                        </div>
+                        <div class="mt-4 flex items-center justify-between">
+                            <div class="flex gap-2">
+                                <button class="w-10 h-10 rounded-full border border-slate-300 focus:outline-none focus:ring-0" id="prevInfo" aria-controls="infoTrack" aria-label="Previous slide">◀</button>
+                                <button class="w-10 h-10 rounded-full border border-slate-300 focus:outline-none focus:ring-0" id="nextInfo" aria-controls="infoTrack" aria-label="Next slide">▶</button>
+                            </div>
+                            <button class="btn btn-secondary px-4 py-2 m-1 rounded-xl" id="pauseInfo" aria-pressed="false">Pause</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Workshops -->
+        <section id="workshops" class="py-14 sm:py-16 bg-slate-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-8 items-start">
+                    <div class="lg:col-span-6 reveal">
+                        <h2 class="text-3xl sm:text-4xl font-semibold">Poetry Workshops</h2>
+                        <ul class="mt-6 space-y-4" role="list">
+                            <li class="flex items-start gap-3">
+                                <div class="mt-1 h-2 w-2 rounded-full" style="background:var(--primary_accent)"></div>
+                                <div>
+                                    <p class="font-medium">Thursday, March 20th</p>
+                                    <p class="text-neutral-600">6:00pm — <span class="text-neutral-500">[Day 1]</span></p>
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <div class="mt-1 h-2 w-2 rounded-full" style="background:var(--secondary_accent)"></div>
+                                <div>
+                                    <p class="font-medium">Thursday, March 27th</p>
+                                    <p class="text-neutral-600">6:00pm — <span class="text-neutral-500">[Day 2]</span></p>
+                                </div>
+                            </li>
+                        </ul>
+                        <p class="mt-6 p-4 rounded-xl border border-slate-200 bg-white"><strong>Incentive:</strong> First 10 Participants who attend both workshops and the poetry slam will receive a Visa gift card.</p>
+                        <div class="mt-6 flex gap-3">
+                            <a href="./contact.html" class="shine inline-flex items-center justify-center text-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition" id="registerWorkshops">Register Here</a>
+                            <a href="./slam_wild_card_entry.html" class="btn-ghost inline-flex items-center justify-center text-center gap-2 rounded-xl px-5 py-3 brand-ring">Poetry Slam Details</a>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 reveal">
+                        <div class="rounded-2xl overflow-hidden shadow-soft">
+                            <img src="../assets/img/Mental-Health-Workshops.jpg" alt="Mental Health Workshops poster" width="1545" height="2000" decoding="async" loading="lazy" onerror="this.classList.add('placeholder')" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Poetry Slam Details (with wide atmospheric image) -->
+        <section id="slam" class="py-14 sm:py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="grid lg:grid-cols-12 gap-8 items-center">
+                    <div class="lg:col-span-6 reveal">
+                        <h2 class="text-3xl sm:text-4xl font-semibold">Mental Wellness Poetry Slam</h2>
+                        <div class="mt-4 space-y-3 text-neutral-600">
+                            <p><strong>Parle Endeavors Mental Wellness Poetry Slam Details:</strong></p>
+                            <p>All poems must have themes of mental health, trauma, or healing to considered for the prizes.</p>
+                            <p>Slam starts promptly at 5:00p.m. in Brooklyn. Please arrive early so we can get started on time.</p>
+                            <p>Poets should plan for 2 rounds, where they will perform a poem that is no more than 3 minutes.</p>
+                            <p>Only 5 poets will move on to the second round.</p>
+                            <p><em>Hosted by Jayden Antwine</em></p>
+                        </div>
+                    </div>
+                    <div class="lg:col-span-6 reveal">
+                        <div class="rounded-2xl overflow-hidden shadow-soft">
+                            <img class="parallax" src="../assets/img/redd-wOj5odhDOZ0-unsplash.jpeg" alt="Expressive performance on stage in moody lighting" width="6000" height="3375" decoding="async" loading="lazy" onerror="this.classList.add('placeholder')" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prizes (counters + donut chart) -->
+        <section id="prizes" class="py-14 sm:py-16 bg-slate-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <h2 class="text-3xl sm:text-4xl font-semibold">Prizes</h2>
+                <div class="mt-6 grid sm:grid-cols-3 gap-4" data-test="counters">
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-white text-center">
+                        <p class="text-neutral-500">First Place</p>
+                        <p class="mt-1 text-3xl font-semibold text-primary" data-counter="250">$0</p>
+                    </div>
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-white text-center">
+                        <p class="text-neutral-500">Second Place</p>
+                        <p class="mt-1 text-3xl font-semibold text-primary" data-counter="150">$0</p>
+                    </div>
+                    <div class="p-6 rounded-2xl border border-slate-200 bg-white text-center">
+                        <p class="text-neutral-500">Third Place</p>
+                        <p class="mt-1 text-3xl font-semibold text-primary" data-counter="100">$0</p>
+                    </div>
+                </div>
+                <div class="mt-10 grid md:grid-cols-2 gap-8 items-center">
+                    <div class="rounded-2xl border border-slate-200 bg-white p-6">
+                        <div id="prizeChartWrap" class="relative">
+                            <canvas id="prizeChart" aria-describedby="prizeChartDesc"></canvas>
+                        </div>
+                        <p id="prizeChartDesc" class="sr-only">Donut chart visualizing prize distribution: First place 50%, Second place 30%, Third place 20% of total $500 prize pool.</p>
+                    </div>
+                    <div>
+                        <p class="text-neutral-600">All poems must address mental health, trauma, or healing themes to be considered for prizes. Two rounds; 3 minutes max per poem; top 5 advance to round two.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Location & Registration -->
+        <section id="location" class="py-14 sm:py-16">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="rounded-3xl border border-slate-200 p-6 sm:p-10 relative overflow-hidden wm">
+                    <img src="../assets/img/black_logo.png" alt="Parlé Endeavors watermark" width="90" height="90" class="absolute right-4 -top-4 w-48 h-48" decoding="async" loading="lazy" aria-hidden="true" onerror="this.classList.add('placeholder')" />
+                    <div class="relative">
+                        <h2 class="text-3xl sm:text-4xl font-semibold">Location</h2>
+                        <address class="not-italic mt-4 text-neutral-600">
+              <p><strong>Bedford Stuyvesant Restoration Plaza</strong></p>
+              <p>Multi-Purpose Room</p>
+              <p>1368 Fulton St.</p>
+              <p>Brooklyn, NY 11216</p>
+            </address>
+                        <div class="mt-6 flex gap-3">
+                            <a href="./contact.html" class="shine inline-flex items-center justify-center text-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition" id="registerLocation">REGISTER HERE</a>
+                            <a href="#prizes" class="btn-ghost inline-flex items-center justify-center text-center gap-2 rounded-xl px-5 py-3 brand-ring">See Prizes</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Recognition & Mission -->
+        <section id="impact" class="py-14 sm:py-16 bg-slate-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+                <div class="reveal">
+                    <p class="inline-flex items-center gap-2 text-sm px-3 py-1 rounded-full border" style="border-color:color-mix(in oklab,var(--primary_accent),#000 20%); color:color-mix(in oklab,var(--primary_accent),#000 20%)">Proud Recipient of The 2023 BeyGood Impact Grant.</p>
+                    <h2 class="text-3xl sm:text-4xl font-semibold mt-6">Mission</h2>
+                    <p class="mt-4 text-neutral-600">Mission: To empower young adults and support youth development through mentorship, scholarships, grants, exposure, and experience. We provide opportunities for supporting youth in the arts, media, journalism, entrepreneurship, and
+                        related fields.</p>
+                    <p class="mt-6 text-xl font-medium" style="color:color-mix(in oklab,var(--secondary_accent),#000 15%)">Authentic support is our highest priority</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= Contact ================= -->
+        <section id="contact" class="py-16 sm:py-20 bg-neutral-50">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10">
+                <div>
+                    <h2 class="text-3xl font-semibold">Get in touch</h2>
+                    <p class="mt-2 text-neutral-600">Have questions about programs, partnerships or press? Send a note—we reply quickly.</p>
+                    <div class="mt-6 space-y-2 text-sm text-blue">
+                        <div class="flex items-center gap-2 brand-text"><i class="bi bi-geo-alt"></i> Brooklyn, New York</div>
+                        <div class="flex items-center gap-2 brand-text"><i class="bi bi-envelope"></i> info@parleendeavors.org</div>
+                    </div>
+                </div>
+
+                <form id="contactForm" class="rounded-3xl border border-neutral-200 bg-white p-6 sm:p-8 shadow-soft grid gap-4" novalidate>
+                    <div>
+                        <label for="name" class="text-sm font-semibold">Your name</label>
+                        <input id="name" name="name" type="text" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="name">Please enter your name.</p>
+                    </div>
+                    <div>
+                        <label for="email" class="text-sm font-semibold">Your email</label>
+                        <input id="email" name="email" type="email" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="email">Please enter a valid email.</p>
+                    </div>
+                    <div>
+                        <label for="subject" class="text-sm font-semibold">Subject</label>
+                        <input id="subject" name="subject" type="text" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="subject">Please add a subject.</p>
+                    </div>
+                    <div>
+                        <label for="message" class="text-sm font-semibold">Your message</label>
+                        <textarea id="message" name="message" rows="5" class="mt-1 w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring text-neutral-600" required></textarea>
+                        <p class="mt-1 hidden text-xs text-red-600" data-error="message">Please write a message.</p>
+                    </div>
+                    <div class="flex items-center justify-between gap-3 text-xs text-neutral-500">
+                        <label class="inline-flex items-center gap-2"><input type="checkbox" required> I consent to be contacted about my inquiry.</label>
+                        <span>We respect your privacy.</span>
+                    </div>
+                    <div class="pt-2"><button class="w-full shine inline-flex justify-center items-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition">Send message</button></div>
+                    <p id="formMsg" class="mt-2 text-sm"></p>
+                </form>
+
+            </div>
+        </section>
+
+        <!-- Donate  -->
+        <section id="donate" class="py-16 md:py-20 bg-slate-50" data-section-id="donate" data-test="donate">
+            <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-2xl sm:text-3xl font-semibold">Donate</h2>
+                <p class="mt-2 text-neutral-600" dir="auto">WE Empowering The Future</p>
+                <div class="mt-6">
+                    <a href="./contact.html" class="shine inline-flex items-center rounded-xl bg-[var(--brand-navy)] px-5 py-3 text-white font-semibold shadow-glow hover:bg-slate-900 transition" role="button">Contact Us to Donate</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ================= Footer ================= -->
+    <footer class="border-t text-neutral-600 border-neutral-200 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 grid lg:grid-cols-3 gap-8 items-start">
+            <div class="space-y-4">
+                <img src=" ../assets/img/Parle-Endeavors-Logo-Hori-09.png" alt="Parlé Endeavors logo (inverse)" class="h-8 w-auto" />
+                <p class="text-sm font-bold text-brand">Empowering the future</p>
+                <p class="text-sm text-neutral-600">Empowering young adults through mentorship, scholarships, grants & experience. Brooklyn, New York.</p>
+            </div>
+            <div class="grid grid-cols-2 gap-6 text-sm">
+                <div>
+                    <div class="font-semibold text-brand">Explore</div>
+                    <ul class="mt-3 space-y-2">
+                        <li><a class="hover:underline" href="./about.html">Programs</a></li>
+                        <li><a class="hover:underline" href="./impact_partners.html">Impact</a></li>
+                        <li><a class="hover:underline" href="./2025_year_day_of_motivation.html">Events</a></li>
+                        <li><a class="hover:underline" href="./contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="font-semibold text-brand">Get involved</div>
+                    <ul class="mt-3 space-y-2">
+                        <li><a class="hover:underline" href="./donate.html">Donate</a></li>
+                        <li><a class="hover:underline" href="./contact.html">Volunteer</a></li>
+                        <li><a class="hover:underline" href="./scholarship_grant.html">Scholarships & Grants</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="space-y-3">
+                <div class="font-semibold text-brand">Newsletter</div>
+                <form class="flex gap-2" onsubmit="event.preventDefault(); this.querySelector('button').textContent='Thanks!';">
+                    <input type="email" required placeholder="you@example.com" class="w-full rounded-xl border border-neutral-300 px-3 py-2 focus-ring" aria-label="Email address">
+                    <button class="rounded-xl bg-[var(--brand-navy)] px-4 py-2 text-white font-semibold shadow-glow hover:bg-slate-900 transition">Subscribe</button>
+                </form>
+                <div class="flex items-center gap-3 text-xl text-neutral-600">
+                    <a href="https://www.instagram.com/parleendeavors/" aria-label="Instagram" class="text-blue text-blue-hover"><i class="bi bi-instagram"></i></a>
+                    <a href="https://www.facebook.com/parleendeavors/" aria-label="Facebook" class="text-blue text-blue-hover"><i class="bi bi-facebook"></i></a>
+                    <a href="https://www.linkedin.com/company/parle-endeavors" aria-label="LinkedIn" class="text-blue text-blue-hover"><i class="bi bi-linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-neutral-200 py-6 text-center text-xs text-neutral-500">© <span id="year"></span> Parlé Endeavors, Inc. All rights reserved.</div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+
+    <!-- script js -->
+    <script src="../assets/script.js"></script>
+
+    <script>
+        (function() {
+            const qa = {
+                issues: []
+            };
+
+            // Brand color extraction from logo
+            function extractBrandColors(url) {
+                return new Promise(function(resolve) {
+                    const img = new Image();
+                    img.crossOrigin = 'anonymous';
+                    img.onload = function() {
+                        try {
+                            const canvas = document.createElement('canvas');
+                            const ctx = canvas.getContext('2d', {
+                                willReadFrequently: true
+                            });
+                            const w = canvas.width = 64,
+                                h = canvas.height = 64;
+                            ctx.drawImage(img, 0, 0, w, h);
+                            const data = ctx.getImageData(0, 0, w, h).data;
+                            // simple 2-color quantization via running averages
+                            let c1 = [0, 0, 0],
+                                c2 = [255, 255, 255];
+                            for (let i = 0; i < data.length; i += 4) {
+                                const r = data[i],
+                                    g = data[i + 1],
+                                    b = data[i + 2];
+                                const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+                                if (lum > 160) {
+                                    c2[0] += r;
+                                    c2[1] += g;
+                                    c2[2] += b;
+                                } else {
+                                    c1[0] += r;
+                                    c1[1] += g;
+                                    c1[2] += b;
+                                }
+                            }
+                            c1 = c1.map(function(v) {
+                                return Math.round(v / (w * h / 2)) || 30;
+                            });
+                            c2 = c2.map(function(v) {
+                                return Math.round(v / (w * h / 2)) || 220;
+                            });
+                            const toHex = function(rgb) {
+                                return '#' + rgb.map(function(x) {
+                                    return x.toString(16).padStart(2, '0');
+                                }).join('');
+                            };
+                            const primary = toHex(c1);
+                            const secondary = toHex(c2);
+                            document.documentElement.style.setProperty('--primary_accent', primary);
+                            document.documentElement.style.setProperty('--secondary_accent', secondary);
+                            resolve({
+                                primary: primary,
+                                secondary: secondary
+                            });
+                        } catch (e) {
+                            resolve(null);
+                        }
+                    };
+                    img.onerror = function() {
+                        resolve(null);
+                    };
+                    img.src = url;
+                });
+            }
+
+            // Mobile menu with focus trap
+            const menuBtn = document.getElementById('menuBtn');
+            const mobileMenu = document.getElementById('mobileMenu');
+            const closeMenu = document.getElementById('closeMenu');
+            let lastFocus = null;
+
+            function openMenu() {
+                lastFocus = document.activeElement;
+                mobileMenu.classList.remove('hidden');
+                var firstRoving = mobileMenu.querySelector('[data-roving] a');
+                if (firstRoving) {
+                    firstRoving.focus();
+                }
+                menuBtn.setAttribute('aria-expanded', 'true');
+                document.addEventListener('keydown', trap);
+            }
+
+            function trap(e) {
+                if (e.key === 'Escape') {
+                    close();
+                    return;
+                }
+                if (e.key !== 'Tab') return;
+                const focusables = mobileMenu.querySelectorAll('a,button');
+                const first = focusables[0],
+                    last = focusables[focusables.length - 1];
+                if (e.shiftKey && document.activeElement === first) {
+                    e.preventDefault();
+                    last.focus();
+                } else if (!e.shiftKey && document.activeElement === last) {
+                    e.preventDefault();
+                    first.focus();
+                }
+            }
+
+            function close() {
+                mobileMenu.classList.add('hidden');
+                menuBtn.setAttribute('aria-expanded', 'false');
+                document.removeEventListener('keydown', trap);
+                if (lastFocus) lastFocus.focus();
+            }
+
+            if (menuBtn) {
+                menuBtn.addEventListener('click', openMenu);
+            }
+
+            var overlayEl = document.querySelector('#mobileMenu [data-overlay]');
+            if (overlayEl) {
+                overlayEl.addEventListener('click', close);
+            }
+
+            if (closeMenu) {
+                closeMenu.addEventListener('click', close);
+            }
+
+            // Scroll reveal
+            const io = new IntersectionObserver(function(entries) {
+                for (const e of entries) {
+                    if (e.isIntersecting) {
+                        e.target.classList.add('is-visible');
+                        io.unobserve(e.target);
+                    }
+                }
+            }, {
+                threshold: 0.15
+            });
+
+            document.querySelectorAll('.reveal').forEach(function(el) {
+                io.observe(el);
+            });
+
+            // Carousel engine (infinite loop, pause on hover/hidden)
+            const track = document.getElementById('infoTrack');
+            const prevBtn = document.getElementById('prevInfo');
+            const nextBtn = document.getElementById('nextInfo');
+            const pauseBtn = document.getElementById('pauseInfo');
+            let idx = 0,
+                playing = true,
+                rafId = null,
+                lastTs = 0,
+                autoDelay = 4000;
+
+            const slideCount = track ? track.children.length : 0;
+
+            function go(i) {
+                if (!track || !slideCount) return;
+                idx = (i + slideCount) % slideCount; // 0,1,2
+                track.style.transform = 'translateX(-' + (idx * 100) + '%)'; // 0%,100%,200%
+            }
+
+            if (prevBtn) {
+                prevBtn.addEventListener('click', function() {
+                    go(idx - 1);
+                });
+            }
+            if (nextBtn) {
+                nextBtn.addEventListener('click', function() {
+                    go(idx + 1);
+                });
+            }
+            if (pauseBtn) {
+                pauseBtn.addEventListener('click', function() {
+                    playing = !playing;
+                    pauseBtn.setAttribute('aria-pressed', String(!playing));
+                });
+            }
+
+            function loop(ts) {
+                if (!playing) {
+                    rafId = requestAnimationFrame(loop);
+                    return;
+                }
+                if (ts - lastTs > autoDelay) {
+                    go(idx + 1);
+                    lastTs = ts;
+                }
+                rafId = requestAnimationFrame(loop);
+            }
+            if (track) {
+                rafId = requestAnimationFrame(loop);
+            }
+
+            document.addEventListener('visibilitychange', function() {
+                playing = document.visibilityState === 'visible';
+            });
+
+            if (track && track.parentElement) {
+                track.parentElement.addEventListener('mouseenter', function() {
+                    playing = false;
+                });
+                track.parentElement.addEventListener('mouseleave', function() {
+                    playing = true;
+                });
+            }
+
+            // Parallax for the wide image in Slam section
+            const parallaxImg = document.querySelector('#slam .parallax');
+            window.addEventListener('scroll', function() {
+                if (!parallaxImg) return;
+                const rect = parallaxImg.getBoundingClientRect();
+                const v = Math.max(0, Math.min(1, 1 - rect.top / window.innerHeight));
+                parallaxImg.style.transform = 'translateY(' + (v * -10) + 'px) scale(1.02)';
+            }, {
+                passive: true
+            });
+
+            // Counters
+            const counterIO = new IntersectionObserver(function(entries) {
+                entries.forEach(function(entry) {
+                    if (entry.isIntersecting) {
+                        const el = entry.target;
+                        const target = +el.getAttribute('data-counter');
+                        let val = 0;
+                        const step = Math.max(1, Math.round(target / 50));
+                        const tick = function() {
+                            val = Math.min(target, val + step);
+                            el.textContent = '$' + val;
+                            if (val < target) requestAnimationFrame(tick);
+                        };
+                        tick();
+                        counterIO.unobserve(el);
+                    }
+                });
+            }, {
+                threshold: 0.6
+            });
+
+            document.querySelectorAll('[data-counter]').forEach(function(el) {
+                counterIO.observe(el);
+            });
+
+            // Chart.js donut (init once)
+            let chart;
+
+            function initChart() {
+                const ctx = document.getElementById('prizeChart');
+                if (!ctx || typeof Chart === 'undefined') return;
+                if (chart) {
+                    chart.destroy();
+                }
+                const rootStyles = getComputedStyle(document.documentElement);
+                const primary = rootStyles.getPropertyValue('--primary_accent').trim();
+                const secondary = rootStyles.getPropertyValue('--secondary_accent').trim();
+
+                chart = new Chart(ctx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['First ($250)', 'Second ($150)', 'Third ($100)'],
+                        datasets: [{
+                            data: [250, 150, 100],
+                            backgroundColor: [primary, secondary, '#e2e8f0'],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        plugins: {
+                            legend: {
+                                position: 'bottom',
+                                labels: {
+                                    usePointStyle: true
+                                }
+                            },
+                            tooltip: {
+                                callbacks: {
+                                    label: function(c) {
+                                        return c.label + ': ' + Math.round(c.parsed / 500 * 100) + '%';
+                                    }
+                                }
+                            }
+                        },
+                        cutout: '62%'
+                    }
+                });
+            }
+
+            window.addEventListener('resize', function() {
+                initChart();
+            }, {
+                passive: true
+            });
+
+            // Hero luminance check to toggle scrim & contrast
+            (function() {
+                const hero = document.querySelector('.hero');
+                const img = document.getElementById('heroImg');
+
+                function check() {
+                    if (!hero || !img) return;
+                    try {
+                        const c = document.createElement('canvas');
+                        const ctx = c.getContext('2d', {
+                            willReadFrequently: true
+                        });
+                        c.width = 32;
+                        c.height = 32;
+                        ctx.drawImage(img, 0, 0, 32, 32);
+                        const d = ctx.getImageData(0, 0, 32, 32).data;
+                        let sum = 0,
+                            n = 0;
+                        for (let i = 0; i < d.length; i += 4) {
+                            sum += 0.2126 * d[i] + 0.7152 * d[i + 1] + 0.0722 * d[i + 2];
+                            n++;
+                        }
+                        const avg = sum / n;
+                        hero.dataset.dark = String(avg < 128);
+                    } catch (e) {
+                        hero.dataset.dark = 'false';
+                    }
+                }
+
+                if (img) {
+                    if (img.complete) check();
+                    else img.addEventListener('load', check);
+                }
+            })();
+
+            // Dynamic brand color extraction then init chart
+            extractBrandColors('https://parleendeavors.org/wp-content/uploads/2022/10/Parle-Endeavors-Logo-Hori-09.png')
+                .then(function() {
+                    initChart();
+                });
+
+            // Developer self-checks / QA report
+            document.addEventListener('DOMContentLoaded', function() {
+                // Ensure selected assets are used at most once (except logo)
+                const used = [
+                    'https://parleendeavors.org/wp-content/uploads/2025/03/Parle-Endeavors-Mental-Wellness-Poetry-Slam.jpg',
+                    'https://parleendeavors.org/wp-content/uploads/2025/03/Mental-Health-Workshops.jpg',
+                    'https://parleendeavors.org/wp-content/uploads/2022/10/redd-wOj5odhDOZ0-unsplash.jpeg?id=4227',
+                    'https://parleendeavors.org/wp-content/uploads/2020/02/pexels-penda-kamati-1447009.jpeg',
+                    'https://parleendeavors.org/wp-content/uploads/2020/02/bg-logo-white.svg'
+                ];
+                used.forEach(function(src) {
+                    const count = Array.prototype.slice.call(document.images).filter(function(i) {
+                        return i.src.indexOf(src) !== -1;
+                    }).length;
+                    if (count > 1) {
+                        qa.issues.push({
+                            type: 'duplicate-image',
+                            src: src,
+                            count: count
+                        });
+                        // Remove extras to enforce one-time usage
+                        let seen = 0;
+                        Array.prototype.slice.call(document.images).forEach(function(i) {
+                            if (i.src.indexOf(src) !== -1) {
+                                seen++;
+                                if (seen > 1) {
+                                    var parent = i.parentElement;
+                                    if (parent) {
+                                        parent.removeChild(i);
+                                    }
+                                }
+                            }
+                        });
+                    }
+                });
+
+                // Check mapped sections exist and not empty
+                const requiredIds = ['home', 'about', 'workshops', 'slam', 'prizes', 'location', 'impact', 'contact', 'donate'];
+                requiredIds.forEach(function(id) {
+                    const el = document.getElementById(id);
+                    if (!el || !el.innerText.trim()) {
+                        qa.issues.push({
+                            type: 'section-missing-or-empty',
+                            id: id
+                        });
+                    }
+                });
+
+                // Hero scrim rule applied flag
+                const heroEl = document.querySelector('.hero');
+                const heroDark = heroEl ? heroEl.dataset.dark : undefined;
+                if (heroDark === undefined) {
+                    qa.issues.push({
+                        type: 'hero-luminance-missing'
+                    });
+                }
+
+                // Carousel keyboard bindings
+                const hasKb = prevBtn && nextBtn && pauseBtn;
+                if (!hasKb) {
+                    qa.issues.push({
+                        type: 'carousel-kb-missing'
+                    });
+                }
+
+                // Log compact QA report
+                const report = {
+                    ok: qa.issues.length === 0,
+                    issues: qa.issues
+                };
+                console.log('QA Report', report);
+            });
+
+        })();
+    </script>
+
+</body>
+
+</html>
